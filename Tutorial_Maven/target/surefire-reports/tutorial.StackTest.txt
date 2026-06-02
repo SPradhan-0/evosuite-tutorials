@@ -1,0 +1,19 @@
+-------------------------------------------------------------------------------
+Test set: tutorial.StackTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.057 sec <<< FAILURE! - in tutorial.StackTest
+Test mechanism  Time elapsed: 2,146,222.147 sec  <<< ERROR!
+java.lang.RuntimeException: Did not manage to automatically find tools.jar. Use -Dtools_jar_location=<path> property
+	at org.evosuite.runtime.agent.ToolsJarLocator.getLoaderForToolsJar(ToolsJarLocator.java:105)
+	at org.evosuite.runtime.agent.AgentLoader.loadAgent(AgentLoader.java:82)
+	at org.evosuite.runtime.agent.InstrumentingAgent.initialize(InstrumentingAgent.java:101)
+	at org.evosuite.runtime.InitializingListener.testRunStarted(InitializingListener.java:114)
+	at org.junit.runner.notification.SynchronizedRunListener.testRunStarted(SynchronizedRunListener.java:35)
+	at org.junit.runner.notification.RunNotifier$1.notifyListener(RunNotifier.java:91)
+	at org.junit.runner.notification.RunNotifier$SafeNotifier.run(RunNotifier.java:72)
+	at org.junit.runner.notification.RunNotifier.fireTestRunStarted(RunNotifier.java:88)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:120)
+	at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:200)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:153)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:103)
+
